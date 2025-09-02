@@ -1,0 +1,157 @@
+/* login start  */
+
+.img{
+    height: 400px;
+}
+/* login end */
+
+/* landing page start */
+.landing-bg{
+    background-image:url("./images/pexels-jplenio-1103970.jpg") ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+/* landing page end  */
+
+/* post list start  */
+
+
+    body{background:#f5f5f5;}
+    .stories {
+      overflow-x:auto;
+      white-space:nowrap;
+      padding:15px 10px;
+      background:#fff;
+      border-radius:12px;
+    }
+    .story {
+      display:inline-flex;
+      flex-direction:column;
+      align-items:center;
+      margin-right:15px;
+    }
+    .ring {
+      width:75px;height:75px;
+      border-radius:50%;
+      padding:3px;
+      background:conic-gradient(#ff2965,#ff9a2b,#ff2965);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+    .ring img {
+      width:70px;height:70px;
+      border-radius:50%;
+      object-fit:cover;
+      background:#fff;
+    }
+    .story small {
+      margin-top:5px;
+      font-size:12px;
+      max-width:70px;
+      overflow:hidden;
+      text-overflow:ellipsis;
+      white-space:nowrap;
+    }
+/* post list end  */
+/* add profile start */
+
+    .profile-form {
+      max-width: 500px;
+      margin: 50px auto;
+      padding: 30px;
+      background-color: #fff;
+      border-radius: 8px;
+      border: 1px solid #dbdbdb;
+    }
+    .form-title {
+      font-weight: 600;
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 24px;
+    }
+
+    .profile-pic {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background-color: #e0e0e0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      margin: 0 auto 20px;
+    }
+    .profile-pic-preview img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .upload-label {
+      cursor: pointer;
+      text-align: center;
+      color: #3897f0;
+      font-weight: 500;
+      display: block;
+      margin-top: 10px;
+    }
+    input[type="file"] {
+      display: none;
+    }
+    /* add profile end  */
+/* profile details start */
+body {
+      background-color: #fafafa;
+      font-family: Arial, sans-serif;
+    }
+    .profile-pic {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 2px solid #ddd;
+    }
+    .stats span {
+      font-weight: bold;
+      margin-right: 10px;
+    }
+    .bio {
+      margin-top: 10px;
+    }
+    .post-grid img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .post-grid .col-4 {
+      padding: 2px;
+    }
+
+.highlights {
+  margin: 30px 0;
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+.high {
+  text-align: center;
+  flex: 0 0 auto;
+}
+.high img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 2px solid #ddd;
+  object-fit: cover;
+}
+.high p {
+  font-size: 14px;
+  margin-top: 5px;
+}
+/* profile details end  */
+    
+
+
